@@ -18,34 +18,23 @@ class Event:
         pass
 
     def fire_callbacks(self, function_name, *args, **kwargs):
-        if function_name not in self.callbacks:
-            return
-        for callback in self.callbacks[function_name]:
-            callback(*args, **kwargs)
+        pass
 
     def add_callback(self, function_name, callback):
-        if function_name not in self.callbacks:
-            self.callbacks[function_name] = []
-
-        self.callbacks[function_name].append(callback)
+        pass
 
     # place custom events below
     def profile_data_updated(self, username, followers_count, following_count):
-        self.fire_callbacks(
-            self.profile_data_updated.__name__,
-            username,
-            followers_count,
-            following_count,
-        )
+        pass
 
     def commented(self, username):
-        self.fire_callbacks(self.commented.__name__, username)
+        pass
 
     def liked(self, username):
-        self.fire_callbacks(self.liked.__name__, username)
+        pass
 
     def followed(self, username):
-        self.fire_callbacks(self.followed.__name__, username)
+        pass
 
     def unfollowed(self, username):
-        self.fire_callbacks(self.unfollowed.__name__, username)
+        pass
